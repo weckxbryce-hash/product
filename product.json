@@ -1,0 +1,27 @@
+[
+  {
+    "naam": "Laptop",
+    "prijs": 1200,
+    "voorraad": 10
+  },
+  {
+    "naam": "Printer",
+    "prijs": 200,
+    "voorraad": 5
+  },
+  {
+    "naam": "Muis",
+    "prijs": 25,
+    "voorraad": 50
+  },
+  {
+    "naam": "Monitor",
+    "prijs": 300,
+    "voorraad": 8
+  },
+  {
+    "naam": "Smartphone",
+    "prijs": 900,
+    "voorraad": 15
+  }
+]
